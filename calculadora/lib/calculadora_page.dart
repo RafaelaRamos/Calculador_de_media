@@ -167,10 +167,10 @@ class _CalculadoraPageState extends State<CalculadoraPage> {
                 ),
                 SizedBox(height: 15),
                 Text("Resultados",style: TextStyle(fontSize: 18,fontWeight: FontWeight.w900)),
-               ResultadoWidget(titulo: "Nome :", resultado: nome,),
-               ResultadoWidget(titulo: "Email :",resultado: email,),
-               ResultadoWidget(titulo: "Notas :",resultado: notas,),
-               ResultadoWidget(titulo: "Média :",resultado: media,),
+               ResultadoWidget(titulo: "Nome: ", resultado: nome,),
+               ResultadoWidget(titulo: "Email: ",resultado: email,),
+               ResultadoWidget(titulo: "Notas: ",resultado: notas,),
+               ResultadoWidget(titulo: "Média: ",resultado: media,),
              
                   Padding(
                   padding: const EdgeInsets.all(8.0),
@@ -212,8 +212,8 @@ class ResultadoWidget extends StatelessWidget {
   Widget build(BuildContext context) {
     return Row(
       children: [
-        Text(titulo,style: TextStyle(fontSize: 14,fontWeight: FontWeight.w900)),
-        Text(resultado ?? "")
+        Text(titulo,style: TextStyle(fontSize: 14)),
+        Text(resultado ?? "",style: TextStyle(fontSize: 14,fontWeight: FontWeight.w900))
       ],
     );
   }
